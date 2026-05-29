@@ -1,0 +1,19 @@
+.DS_Store
+*.log
+*.error.log
+
+# Swift Package Manager
+.build/
+Packages/
+.swiftpm/
+
+# Xcode and local build output
+DerivedData/
+*.xcuserstate
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Local app/runtime files
+*.app/
+config.json
+*.plist.local
