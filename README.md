@@ -37,6 +37,8 @@ swift build
 
 The Claude usage lookup in this macOS menu-bar app has been disabled to comply with Claude's usage policies.
 
+This project no longer uses Claude session cookies or undocumented endpoints. Future integrations should use officially supported APIs only.
+
 - It makes no Claude usage or other Claude network requests.
 - It does not read, store, or send Cookies, organization UUIDs, tokens, or other credentials.
 - It contains no automatic refresh, polling, or scheduled-request logic.
